@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteo Brutal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-effects"></div>
+    <div class="container">
+        <header>
+            <h1 class="neon-text">SORTEO <span class="flicker">TC</span></h1>
+        </header>
+
+        <main class="app-layout">
+            <section class="controls-section" id="setupPanel">
+                <div class="card glass-panel">
+                    <h2>Participantes</h2>
+                    <p class="subtitle">Ingresa los nombres (uno por línea)</p>
+                    <textarea id="participantsInput" placeholder="Juan Perez&#10;Maria Gomez&#10;Carlos Ruiz..."></textarea>
+                    <div class="button-group">
+                        <button id="btnLoad" class="cyber-button">CARGAR NOMBRES</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="draw-section hidden" id="drawPanel">
+                <div class="card glass-panel center-content">
+                    <div id="drawDisplay" class="draw-display">
+                        <span class="placeholder-text">¿LISTOS?</span>
+                    </div>
+                    <div class="stats">
+                        <span>Restantes: <b id="countRemaining">0</b></span>
+                    </div>
+                    <button id="btnDraw" class="cyber-button glitch-effect">
+                        <span class="text">SORTEAR</span>
+                        <span class="decoration"></span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <div class="card glass-panel">
+                    <h2>Resultados</h2>
+                    <ul id="winnersList" class="winners-list">
+                        <!-- Winners will appear here -->
+                    </ul>
+                    <button id="btnReset" class="secondary-button hidden">Reiniciar</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
